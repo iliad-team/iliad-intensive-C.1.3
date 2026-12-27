@@ -35,7 +35,7 @@ Claude a Bash shell, and the course assumes Bash.
 **Step 2: pick one**
 
 - **VS Code** (1.94+): open Extensions (`Cmd+Shift+X` / `Ctrl+Shift+X`), install "Claude Code"
-  by Anthropic, open your project folder and the Claude panel (sidebar icon, or `Cmd+Esc` / `Ctrl+Esc`).
+  by Anthropic, open your project folder and the Claude panel (sidebar icon, or `Cmd+Esc` / `Ctrl+Esc`, on Windows `Alt+Y`).
   If it asks you to sign in, quit VS Code completely and reopen it.
   [Docs](https://code.claude.com/docs/en/vs-code#install-the-extension)
 - **Terminal, macOS / Linux**: `curl -fsSL https://claude.ai/install.sh | bash`, open a new
@@ -47,7 +47,7 @@ Claude a Bash shell, and the course assumes Bash.
 
 ### Optional: herdr (macOS / Linux)
 
-[herdr](https://herdr.dev/) is a terminal workspace manager built for running several
+[herdr](https://herdr.dev/tui/) is a terminal workspace manager built for running several
 Claude agents at once (one workspace per project, one tab per branch), and it shows which
 agent needs you. Install it with:
 
@@ -57,7 +57,7 @@ curl -fsSL https://herdr.dev/install.sh | sh
 
 then run `herdr`. To look at files next to Claude, install [neovim](https://neovim.io/)
 (`brew install neovim` on macOS; on Linux use the [release binaries](https://github.com/neovim/neovim/blob/master/INSTALL.md),
-apt's version is too old) with [LazyVim](https://www.lazyvim.org/installation).
+apt's version is often too old) with [LazyVim](https://www.lazyvim.org/installation).
 Plain neovim already takes mouse clicks and scrolling; LazyVim adds a file tree and tabs you
 can click.
 
