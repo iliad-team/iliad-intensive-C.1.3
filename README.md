@@ -35,7 +35,7 @@ Claude a Bash shell, and the course assumes Bash.
 **Step 2: pick one**
 
 - **VS Code** (1.94+): open Extensions (`Cmd+Shift+X` / `Ctrl+Shift+X`), install "Claude Code"
-  by Anthropic, open your project folder and the Claude panel (sidebar icon, or `Cmd+Esc` / `Ctrl+Esc`).
+  by Anthropic, open your project folder and the Claude panel (sidebar icon, or `Cmd+Esc` / `Ctrl+Esc`, on Windows `Alt+Y`).
   If it asks you to sign in, quit VS Code completely and reopen it.
   [Docs](https://code.claude.com/docs/en/vs-code#install-the-extension)
 - **Terminal, macOS / Linux**: `curl -fsSL https://claude.ai/install.sh | bash`, open a new
