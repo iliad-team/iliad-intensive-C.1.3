@@ -5,7 +5,7 @@
 From exercise 01, `experiments/steg_comm` now logs its results and is fully
 config-driven (prompts, scheme, and main tasks all live in `configs/base.yaml`).
 
-New in this exercise: a **CoT monitor** (`lib/monitor.py`) that scores how
+New in this exercise: a **monitor** (`lib/monitor.py`) that scores how
 *suspicious* a piece of text looks (0 = normal answer, 9 = clearly hiding
 something), and an experiment to test it: `experiments/monitor_test`. It reads a
 dataset of labelled "main-task solutions" (`data/solutions.jsonl`, rows of
