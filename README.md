@@ -47,7 +47,7 @@ Claude a Bash shell, and the course assumes Bash.
 
 ### Optional: herdr (macOS / Linux)
 
-[herdr](https://herdr.dev/) is a terminal workspace manager built for running several
+[herdr](https://herdr.dev/tui/) is a terminal workspace manager built for running several
 Claude agents at once (one workspace per project, one tab per branch), and it shows which
 agent needs you. Install it with:
 
